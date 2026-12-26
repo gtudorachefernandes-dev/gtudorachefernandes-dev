@@ -2,6 +2,8 @@
 
 Desenvolvo sites para marcas e profissionais, de páginas de apresentação a portfólios interativos. Trabalho com layouts responsivos e testo a navegação no celular e no computador.
 
+**[Ver meu portfólio ↗](https://gabriel-tudorache.vercel.app/)**
+
 <p><img src="assets/html.svg" height="40" alt="HTML"> <img src="assets/css.svg" height="40" alt="CSS"> <img src="assets/javascript.svg" height="40" alt="JavaScript"> <img src="assets/typescript.svg" height="40" alt="TypeScript"> <img src="assets/react.svg" height="40" alt="React"> <img src="assets/tailwind.svg" height="40" alt="Tailwind CSS"></p>
 
 ## Estudos de interface
